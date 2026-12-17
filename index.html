@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Social Stylist | Salon Marketing Studio</title>
+<style>
+:root{--ivory:#f6f3ee;--sand:#d9cdbf;--taupe:#a69a8d;--mocha:#554d45;--ink:#292725;--white:#fff;--line:#e5ded5}
+*{box-sizing:border-box}body{margin:0;background:var(--ivory);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header{background:var(--ink);color:#f8f5f0;padding:26px max(6vw,24px) 34px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:20px;max-width:1180px;margin:auto}
+.brand{display:flex;align-items:center;gap:12px;font-size:13px;letter-spacing:.17em;font-weight:700}
+.mark{width:38px;height:38px;border-radius:12px;background:var(--sand);color:var(--ink);display:grid;place-items:center;font-size:20px}
+.pill{border:1px solid #77716a;border-radius:30px;padding:7px 12px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#e4ddd4}
+.hero{max-width:1180px;margin:55px auto 8px}.eyebrow{color:#cbbcac;text-transform:uppercase;letter-spacing:.18em;font-size:11px;font-weight:700}
+h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(38px,6vw,66px);line-height:1.02;max-width:700px;margin:14px 0}
+.hero p{color:#d8d0c7;max-width:550px;line-height:1.7;font-size:15px}
+main{max-width:1180px;margin:38px auto;padding:0 24px 60px;display:grid;grid-template-columns: minmax(0,1.05fr) minmax(320px,.95fr);gap:24px}
+.panel{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:25px;box-shadow:0 8px 30px rgba(52,43,35,.04)}
+.panel h2{font-family:Georgia,serif;font-weight:400;font-size:27px;margin:0 0 7px}.sub{color:#81786f;font-size:13px;line-height:1.6;margin:0 0 22px}
+.feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:23px}
+.feature{border:1px solid var(--line);border-radius:13px;padding:14px;text-align:left;background:#fff;cursor:pointer;transition:.2s;color:var(--ink)}
+.feature:hover,.feature.active{border-color:var(--mocha);background:#f4f0ea}.feature .ico{font-size:19px;display:block;margin-bottom:9px}.feature strong{display:block;font-size:13px}.feature small{color:#81786f;display:block;margin-top:4px;font-size:11px}
+label{display:block;font-size:12px;font-weight:700;margin:16px 0 7px;color:#514a43}
+input,textarea,select{width:100%;border:1px solid #ded7cf;border-radius:10px;padding:12px 13px;font:inherit;font-size:13px;background:#fff;color:var(--ink);outline:none}
+input:focus,textarea:focus,select:focus{border-color:var(--taupe);box-shadow:0 0 0 3px #a69a8d22}textarea{resize:vertical;min-height:92px;line-height:1.5}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.primary{width:100%;border:0;border-radius:11px;background:var(--ink);color:white;padding:14px 16px;margin-top:22px;font-weight:650;cursor:pointer;font-size:13px}
+.primary:hover{background:var(--mocha)}.output{background:#f8f6f2;border:1px solid var(--line);border-radius:13px;padding:18px;min-height:250px;white-space:pre-wrap;line-height:1.65;font-size:13px;color:#4f4942}
+.output.empty{display:flex;align-items:center;justify-content:center;text-align:center;color:#958b81;white-space:normal}
+.output-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;gap:12px}
+.output-head h3{font-family:Georgia,serif;font-size:22px;font-weight:400;margin:0}
+.copy{border:1px solid #d7cec4;background:white;border-radius:9px;padding:8px 11px;font-size:11px;cursor:pointer;color:var(--mocha)}
+.note{font-size:11px;color:#8b8177;line-height:1.6;margin-top:14px}
+.tag{display:inline-block;background:#eee8e0;color:#655b51;border-radius:30px;padding:5px 9px;font-size:10px;margin:0 5px 7px 0}
+footer{text-align:center;padding:20px;color:#8b8177;font-size:11px}
+@media(max-width:800px){main{grid-template-columns:1fr;margin-top:22px}.hero{margin-top:38px}.panel{padding:20px}}
+@media(max-width:430px){.row{grid-template-columns:1fr}.top{align-items:flex-start}.pill{font-size:9px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <div class="brand"><div class="mark">✦</div><span>THE SOCIAL STYLIST</span></div>
+    <div class="pill">AI salon marketing studio</div>
+  </div>
+  <section class="hero">
+    <div class="eyebrow">Your salon. Your style. Your social presence.</div>
+    <h1>Make your next post<br>your best one.</h1>
+    <p>A creative marketing workspace for modern hair salons. Plan content, write captions, create promotions, and dream up videos that bring your brand to life.</p>
+  </section>
+</header>
+<main>
+  <section class="panel">
+    <h2>Create something beautiful.</h2>
+    <p class="sub">Choose a tool, add a few details, and build a prompt tailored to your salon.</p>
+    <div class="feature-grid" id="features">
+      <button class="feature active" data-feature="Caption"><span class="ico">✎</span><strong>Caption Writer</strong><small>Scroll-stopping captions</small></button>
+      <button class="feature" data-feature="Content Calendar"><span class="ico">▦</span><strong>Content Calendar</strong><small>A week of fresh ideas</small></button>
+      <button class="feature" data-feature="Promotion"><span class="ico">✧</span><strong>Promotion Creator</strong><small>Campaigns that get noticed</small></button>
+      <button class="feature" data-feature="Reel Ideas"><span class="ico">▷</span><strong>Reel & Story Ideas</strong><small>Short-form video concepts</small></button>
+    </div>
+    <form id="creator">
+      <label for="topic">What are we creating content about?</label>
+      <input id="topic" value="Hair extensions" placeholder="e.g. balayage, extensions, summer special">
+      <label for="details">Tell us a little more</label>
+      <textarea id="details">Beautifully hand-sewn extensions. We want to show the quality of the work and attract new clients.</textarea>
+      <div class="row">
+        <div><label for="platform">Platform</label><select id="platform"><option>Instagram</option><option selected>TikTok</option><option>Both</option></select></div>
+        <div><label for="tone">Brand voice</label><select id="tone"><option selected>Trendy & conversational</option><option>Clean & sophisticated</option><option>Playful & fun</option><option>Educational & helpful</option></select></div>
+      </div>
+      <button class="primary" type="submit">✦ Build my AI prompt</button>
+    </form>
+  </section>
+  <section class="panel">
+    <div class="output-head"><div><h3>Your creative brief</h3><span class="tag" id="featureTag">Caption</span><span class="tag">Modern • Neutral • Fresh</span></div><button class="copy" id="copy" type="button">Copy prompt</button></div>
+    <div class="output empty" id="output">Your custom AI prompt will appear here.<br>Choose a content tool and select “Build my AI prompt.”</div>
+    <p class="note"><strong>How it works:</strong> This website prototype prepares a detailed prompt using your selections. Paste it into ChatGPT or another connected AI assistant to generate the finished content. A live AI connection would require a secure backend and an API key.</p>
+  </section>
+</main>
+<footer>THE SOCIAL STYLIST · YOUR SALON'S CREATIVE SIDEKICK</footer>
+<script>
+let feature="Caption";
+const featureButtons=[...document.querySelectorAll(".feature")];
+featureButtons.forEach(btn=>btn.addEventListener("click",()=>{
+  feature=btn.dataset.feature;
+  featureButtons.forEach(b=>b.classList.toggle("active",b===btn));
+  document.getElementById("featureTag").textContent=feature;
+}));
+const prompts={
+"Caption":"Write a ready-to-use caption with a strong opening, specific service details, a natural call to action, and relevant hashtags.",
+"Content Calendar":"Create a 7-day content calendar. For each day include the post format, concept, marketing goal, caption, hashtags, and visual suggestion. Vary the content across client attraction, engagement, education, stylist personality, and bookings.",
+"Promotion":"Create a complete original salon campaign. Include a campaign name, promotional concept, Instagram/TikTok caption, Story sequence, visual direction, and clear call to action. Make the offer terms realistic and flag anything the salon must confirm.",
+"Reel Ideas":"Create 5 original short-form video ideas. For each include a concept, attention-grabbing hook, ordered filming shot list, on-screen text, ready-to-use caption, and hashtags. Also include 3 interactive Story ideas."
+};
+let currentPrompt="";
+document.getElementById("creator").addEventListener("submit",e=>{
+ e.preventDefault();
+ const topic=document.getElementById("topic").value.trim();
+ const details=document.getElementById("details").value.trim();
+ const platform=document.getElementById("platform").value;
+ const tone=document.getElementById("tone").value;
+ currentPrompt=`Act as The Social Stylist, an expert AI marketing assistant for a trendy, modern hair salon targeting women ages 18–35.\n\nBrand aesthetic: clean, neutral, modern.\nBrand voice: ${tone}.\nCreate: ${feature}.\nService/topic: ${topic}.\nAdditional details: ${details}.\nPlatform: ${platform}.\n\n${prompts[feature]}\n\nMake the content original, specific, creative, polished, and realistic for a salon to use. Avoid generic marketing clichés.`;
+ document.getElementById("output").classList.remove("empty");
+ document.getElementById("output").textContent=currentPrompt;
+ document.getElementById("featureTag").textContent=feature;
+});
+document.getElementById("copy").addEventListener("click",async()=>{
+ if(!currentPrompt){document.getElementById("output").textContent="Build a prompt first, then you can copy it here.";return;}
+ try{await navigator.clipboard.writeText(currentPrompt);document.getElementById("copy").textContent="Copied!";setTimeout(()=>document.getElementById("copy").textContent="Copy prompt",1600);}
+ catch(e){document.getElementById("copy").textContent="Select and copy";}
+});
+</script>
+</body>
+</html>
